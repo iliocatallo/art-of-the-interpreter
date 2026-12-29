@@ -1437,7 +1437,7 @@ test(`(double 3) evaluates to 6`, () => {
 });
 
 
-function еval(exp, procedures, env = STable.empty()) {
+function еval(exp, procedures, env = STable.empty() /* ⟸  */) {
   if (isSelfEvaluating(exp)) {
     return exp;
   }
@@ -1485,7 +1485,7 @@ test(`(double 3) evaluates to 6`, () => {
 });
 
 
-function еval(exp, procedures, env = STable.empty()) {
+function еval(exp, procedures, env = STable.empty() /* ⟸  */) {
   if (isSelfEvaluating(exp)) {
     return exp;
   }
