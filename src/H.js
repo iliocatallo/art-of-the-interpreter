@@ -22,7 +22,6 @@ import {
   operands,
   operator,
   textOfQuotation,
-  variableName,
 } from './Expression.js';
 import { applyPrimitive, dynamicParamName, isDynamicParam, isPrimitive, Procedure } from './Procedure.js';
 import { sexp } from './sexp.js';
