@@ -11,11 +11,13 @@ export class STable {
     if (Array.isArray(frameOrIds) && maybeValues != undefined) {
       return STable.empty().extend(frameOrIds, maybeValues);
     }
-    return new STable(frameOrIds, null);
+    let frame = Object.assign(Object.create(null), frameOrIds);
+    return new STable(frame, null);
   }
 
   static empty() {
-    return new STable({}, null);
+    let frame = Object.create(null);
+    return new STable(frame, null);
   }
 
   isEmpty() {
@@ -43,7 +45,7 @@ export class STable {
     if (ids.length !== vals.length) {
       throw new Error(`STable: identifiers and values are not the same length`);
     }
-    let frame = {};
+    let frame = Object.create(null);
     for (let i = 0; i < ids.length; i++) {
       let id = ids[i];
       let val = vals[i];
