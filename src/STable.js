@@ -53,7 +53,7 @@ export class STable {
   }
 
   set(id, val) {
-    if (this.#frame[id]) {
+    if (this.#frame[id] !== undefined) {
       this.#frame[id] = val;
       return this;
     }
